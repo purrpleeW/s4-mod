@@ -26,7 +26,7 @@ Requires Windows x64, Git, Python 3.10+, LLVM 22.1+, and Visual Studio C++ build
 - Run `Build.cmd` to get dependencies, configure the project, and build the client automatically.
 
 ```bat
-git clone https://git.zeromods.xyz/ZeroMods/s4-mod.git
+git clone https://github.com/purrpleeW/s4-mod.git
 cd s4-mod
 Build.cmd
 ```
